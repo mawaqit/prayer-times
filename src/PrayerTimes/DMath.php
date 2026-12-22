@@ -41,7 +41,10 @@ class DMath
 
     public static function arccot($x)
     {
-        return self::rtd(atan(1/$x));
+        if ($x == 0) {
+            return 90.0;
+        }
+        return self::rtd(atan(1 / $x));
     }
     public static function arctan2($y, $x)
     {
